@@ -15,6 +15,6 @@ Once you are sure you have all the packages needed, you can proceed by downloadi
 
 If everything goes well, you must see the following on your terminal:
 
-[[https://github.com/username/repository/blob/master/images/main-screen.png]]
+[[https://github.com/arcalette/repository/blob/master/images/main-screen.png]]
 
 

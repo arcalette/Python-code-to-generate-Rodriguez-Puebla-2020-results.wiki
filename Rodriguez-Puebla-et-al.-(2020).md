@@ -1,6 +1,6 @@
 Welcome to the Python code to generate Rodriguez Puebla et al. (2020) results wiki!
 
-We share a python 3 code that generates a .dat file and outputs a figure plotting some results that you are interested from Rodriguez-Puebla et al. (2020) paper named **The bivariate gas-stellar mass distributions and the mass functions of early- and late-type galaxies at z∼0**.
+We share a python 3 code that generates .dat files and outputs figures plotting some results that you are interested from Rodriguez-Puebla et al. (2020) paper named **The bivariate gas-stellar mass distributions and the mass functions of early- and late-type galaxies at z∼0**.
 
 The first thing you should do, is to verify you have installed the following python 3 packages:
  * distutils
@@ -10,3 +10,5 @@ The first thing you should do, is to verify you have installed the following pyt
  * sys
  * matplotlib
  * scipy
+
+Once you are sure you have all the packages needed, you can proceed by downloading all the files uploaded and extract them in any path you like in your PC. To test if the code is going to work properly, you can open a terminal, go to the path you just extracted the files and type "./run_code".
